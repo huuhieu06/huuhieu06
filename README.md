@@ -8,14 +8,14 @@ Electronics & Telecommunications Engineering
 
 I am an Electronics and Telecommunications Engineering student at **Da Nang University of Science and Technology**.
 
-## What I Work On
+<!--## What I Work On
 
 - **Digital IC Design** — Combinational and sequential logic.
 - **FPGA Development** — Verilog HDL, FPGA implementation, simulation.
 - **Embedded Systems** — Microcontroller programming, sensor integration, and hardware-software interfacing.
 - **Electronic Circuit Design** — Circuit design, simulation, and PCB development.
 - **Edge AI** — Applying AI models to small devices and embedded systems.
-
+-->
 ## Technical Skills
 
 - **HDL:** Verilog HDL
