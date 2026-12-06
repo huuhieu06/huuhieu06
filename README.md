@@ -28,7 +28,6 @@ I am an Electronics and Telecommunications Engineering student at **Da Nang Univ
 ## Contact
 
 - **Email:** [huuhieu2611@gmail.com](mailto:huuhieu2611@gmail.com)
-- **Telegram:** [@huuhieu206](https://t.me/huuhieu206)
 - **GitHub:** [@huuhieu06](https://github.com/huuhieu06)
 
 <div align="center">
